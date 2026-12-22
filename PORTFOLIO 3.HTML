@@ -1,0 +1,32 @@
+PORTFOLIO 3
+<html>
+<head>
+    <title>Dynamic Web Page</title>
+</head>
+<body>
+
+    <h2>JavaScript Using Strings And Functions</h2>
+
+    Enter Your Name:
+    <input type="text" id="name">
+
+    <button onclick="showMessage()">Submit</button>
+
+    <h3 id="result"></h3>
+
+    <script type="text/javascript">
+
+        function showMessage()
+        {
+            var name = document.getElementById("name").value;
+
+            var msg = "Hello " + name;
+
+            document.getElementById("result").innerHTML =
+            msg.toUpperCase() + "<br>Welcome to JavaScript!";
+        }
+
+    </script>
+
+</body>
+</html>

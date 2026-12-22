@@ -1,0 +1,72 @@
+PORTFOLIO 5
+<html>
+<head>
+    <title>Web Forms and Images</title>
+</head>
+
+<body>
+
+<h2>JavaScript Using Web Forms & Images</h2>
+
+<form onsubmit="showDetails(); return false;">
+
+    Name:
+    <input type="text" id="name" required>
+    <br><br>
+
+    Email:
+    <input type="email" id="email" required>
+    <br><br>
+
+    Course:
+    <select id="course">
+        <option>COPA</option>
+        <option>ITI</option>
+        <option>Computer Basics</option>
+    </select>
+    <br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+<h3>Student Details</h3>
+
+<p id="result"></p>
+
+<img src="C:\Users\Acer\Pictures\Screenshots\Screenshot 2026-09-17 124641.png" alt="Computer" width="250">
+
+<script>
+
+function showDetails() {
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let course = document.getElementById("course").value;
+
+    let gender = document.querySelector(
+        'input[name="gender"]:checked'
+    );
+
+    if (gender == null) {
+        alert("Please select gender");
+        return;
+    }
+
+    document.getElementById("result").innerHTML =
+        "Name: " + name + "<br>" +
+        "Email: " + email + "<br>" +
+        "Course: " + course + "<br>" +
+        "Gender: " + gender.value;
+
+}
+
+</script>
+
+</body>
+</html>
